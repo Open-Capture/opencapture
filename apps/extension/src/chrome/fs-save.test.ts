@@ -4,7 +4,7 @@ import { saveToDirectory } from "./fs-save";
 
 /**
  * Just enough of FileSystemDirectoryHandle to behave the way Chromium's does
- * where the reported issue lives: getFileHandle without `create` rejects NotFoundError
+ * where this defect lives: getFileHandle without `create` rejects NotFoundError
  * for a missing name, with `create` it opens whatever is already there, and
  * createWritable starts from empty — which is exactly what turned "save" into
  * "replace".
