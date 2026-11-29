@@ -130,6 +130,7 @@ const messages: Record<string, string> = {
   "Copied to clipboard.": "已複製到剪貼簿。",
   "Firefox for Android can't copy images, so it is saved as a PNG instead.": "Android 版 Firefox 無法複製圖片，已改為儲存為 PNG。",
   "Done.": "完成。",
+  "Done, captured in {count} files.": "完成，已擷取為 {count} 個檔案。",
   "Selection cancelled.": "已取消選取。",
   "Too large to edit on this device.": "太大，無法在此裝置上編輯。",
   "No captured image found — capture a page first, then click Annotate.": "找不到已擷取的圖片——請先擷取網頁，再點選「標註」。",

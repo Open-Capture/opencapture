@@ -130,6 +130,7 @@ const messages: Record<string, string> = {
   "Copied to clipboard.": "Copiado al portapapeles.",
   "Firefox for Android can't copy images, so it is saved as a PNG instead.": "Firefox para Android no puede copiar imágenes, así que se guarda como PNG.",
   "Done.": "Listo.",
+  "Done, captured in {count} files.": "Listo, capturado en {count} archivos.",
   "Selection cancelled.": "Selección cancelada.",
   "Too large to edit on this device.": "Demasiado grande para editarla en este dispositivo.",
   "No captured image found — capture a page first, then click Annotate.": "No se encontró ninguna captura: captura una página primero y luego pulsa Anotar.",
